@@ -2,6 +2,8 @@
 
 This branch demonstrates a **simple Jetpack Compose app** that manages a list of names.
 
+![App Screenshot](app.png)
+
 ### 📌 What this app does
 - Displays a list of names
 - Allows the user to type a name into a text field

@@ -49,10 +49,12 @@ class MainActivity : ComponentActivity() {
         setContent {
             ComposeLearningTheme {
                 Scaffold(modifier = Modifier.fillMaxSize(),
-                    contentWindowInsets = WindowInsets.safeGestures,
+//                    contentWindowInsets = WindowInsets.safeGestures,
+                    contentWindowInsets = WindowInsets.safeDrawing,
                     topBar = {
                         TopAppBar(
-                            title ={ Text("Names List")}
+                            title ={ Text("Names List",
+                            )}
                         )}
 
                 ) { innerPadding ->
@@ -75,6 +77,14 @@ fun NameList(name: String, modifier: Modifier = Modifier) {
 
     var names by remember {
         mutableStateOf(listOf<String>())
+    }
+
+    fun onAdd(){
+        if (name.isEmpty()){
+            return;
+        }
+        names += name.trim()
+        name = ""
     }
 
     Column(
@@ -101,12 +111,7 @@ fun NameList(name: String, modifier: Modifier = Modifier) {
                 modifier = Modifier.width(20.dp)
             )
 
-            Button(
-                onClick = {
-                    names += name
-                    name = ""
-                }
-            ) {
+            Button(onClick = {onAdd()}) {
                 Text("Add")
             }
         }
@@ -119,7 +124,6 @@ fun NameList(name: String, modifier: Modifier = Modifier) {
                 NameListItem(currentName)
             }
         }
-        
     }
 
 }
