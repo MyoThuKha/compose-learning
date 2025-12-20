@@ -1,8 +1,9 @@
+<img src="app.png" alt="App Screenshot" width="200"/>
+
+
 ## Compose Name List App
 
 This branch demonstrates a **simple Jetpack Compose app** that manages a list of names.
-
-<img src="app.png" alt="App Screenshot" width="200"/>
 
 ### 📌 What this app does
 - Displays a list of names
