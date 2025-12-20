@@ -2,7 +2,7 @@
 
 This branch demonstrates a **simple Jetpack Compose app** that manages a list of names.
 
-![App Screenshot](app.png)
+<img src="app.png" alt="App Screenshot" width="200"/>
 
 ### 📌 What this app does
 - Displays a list of names
