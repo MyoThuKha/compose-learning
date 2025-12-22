@@ -10,7 +10,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.requiredWidth
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -49,7 +48,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
             .border(5.dp, Color.Blue)
     ) {
         Text("Hello,")
-        Text("World!")
+        Text(name)
     }
 }
 
